@@ -1,5 +1,7 @@
 # AuraLens Beauty Analysis
 
+> Wellness prototype, not a diagnostic tool. The camera-based outputs and nutrition or skincare suggestions have not been established as clinically valid. Do not use them to diagnose a condition or make treatment decisions. Use consenting test participants and avoid collecting or retaining face images unnecessarily.
+
 AuraLens is a modern, high-performance beauty and wellness analysis platform built with Next.js 15, React 19, and Tailwind CSS 4. It leverages real-time computer vision and data-driven insights to provide personalized nutrition and skincare synergy recommendations.
 
 ## Core Features
